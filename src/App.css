@@ -1,0 +1,148 @@
+body {
+  background: #080a0f;
+}
+
+.navbar .nav-link.active {
+  color: #ff4d67 !important;
+}
+
+nav.nav-hero {
+  padding-block: 15px;
+  background: linear-gradient(
+    100deg,
+    rgb(8, 10, 15),
+    rgb(17, 21, 30),
+    rgb(23, 28, 39)
+  );
+}
+.nav-text {
+  color: white;
+  font-weight: bold;
+  font-size: 25px;
+  text-decoration: none;
+}
+
+.nav-hero .navbar-nav .nav-item li:hover {
+  color: #ff4d67 !important;
+}
+
+.navIcon {
+  color: #ff4d67;
+}
+.icon {
+  color: #ff4d67;
+}
+
+/*!card*/
+.card-parent {
+  position: relative;
+}
+.icon-star {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  z-index: 5;
+  color: rgb(212, 212, 41);
+  padding-block: 8px;
+  padding-inline: 16px;
+  background-color: #090b10d1;
+  border-radius: 10px;
+}
+.patch-text {
+  position: absolute;
+  bottom: 5px;
+  left: 5px;
+  color: white;
+  background-color: #090b10d1;
+  padding-block: 8px;
+  padding-inline: 16px;
+  border-radius: 10px;
+}
+.card .card-body {
+  background-color: #11151e;
+}
+.card .card-body .card-title {
+  color: #ff4d67;
+  font-weight: bold;
+  font-size: 18px;
+}
+.card .card-body .card-text {
+  color: #9da5b3;
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  text-overflow: ellipsis;
+  -webkit-line-clamp: 4;
+}
+.movie-hero {
+  background-size: cover;
+  background-position: center top;
+  border-bottom: 4px solid #ff4d67;
+  position: relative;
+}
+.movie-poster {
+  aspect-ratio: 2/3;
+  object-fit: cover;
+  width: 100%;
+  border-radius: 16px;
+  border: 2px solid rgb(210, 210, 210, 1);
+  box-shadow: 0 1.5rem 3rem #0009;
+}
+.img-fluid {
+  max-width: 100%;
+  height: auto;
+}
+.score {
+  width: 72px;
+  height: 72px;
+  border-radius: 9999px;
+  display: grid;
+  place-items: center;
+  background: conic-gradient(#ff4d67 63%, rgb(255, 255, 255, 09));
+}
+.score span {
+  width: 57.6px;
+  height: 57.6px;
+  border-radius: 9999px;
+  display: grid;
+  place-items: center;
+  background-color: #080a0f;
+  font-size: 20px;
+  font-weight: 700;
+}
+.heading {
+  border-left: 4px solid #ff4d67;
+  padding-left: 12px;
+  text-align: left;
+}
+.bottom-two {
+  background-color: hsla(0, 0%, 100%, 0);
+  color: rgba(255, 255, 255, 0.247);
+}
+.bottom-two:hover {
+  background-color: #171c27;
+  color: white;
+}
+.address-two {
+  border-left: 4px solid #ff4d67;
+  padding-left: 12px;
+  text-align: left;
+  color: white;
+}
+.movie-muted {
+  color: #9da5b3;
+}
+.movie-logo-letter {
+  width: 48px;
+  height: 48px;
+  border-radius: 9999px;
+  background-color: #ff4d67;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: white;
+}
+.card-footer {
+  background-color: #171c27;
+}
